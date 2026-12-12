@@ -45,8 +45,8 @@ class View:
             winner = game.check_winner()
             status = f"{names[winner]} wins! (R = restart)" if winner else "Tie! (R = restart)"
         else:
-            status = f"{names[game.current_player]}'s turn. {message}"
-        text = f"Black: {game.count('B')} | White: {game.count('W')}   {status}"
+            status = f"{names[game.current_player]}'s turn {message}"
+        text = f"Black: {game.count('B')}   White: {game.count('W')}   {status}"
         pygame.draw.rect(self.screen, (30, 30, 30), (0, HEIGHT, WIDTH, BAR))
         self.screen.blit(self.font.render(text, True, W_COLOR), (10, HEIGHT + 16))
         pygame.display.flip()
