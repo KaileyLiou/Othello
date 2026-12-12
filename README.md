@@ -1,4 +1,4 @@
-# Othello AI
+# Othello Game
 A Pygame Othello game with a Minimax AI using depth-limited search, alpha-beta pruning, and a positional heuristic.
 
 Click a dot to move and press R to restart.
